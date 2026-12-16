@@ -57,8 +57,8 @@ Senior Software Engineer | 8+ Years in Backend Engineering | Python â€¢ Django â
       <br>Laravel
     </td>
    <td align="center" width="96">
-     <img src="https://cdnjs.cloudflare.com/ajax/libs/devicon/2.15.1/icons/codeigniter/codeigniter-plain.svg" width="65" height="65" alt="CodeIgniter" />
-      <br>CodeIgniter
+      <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/codeigniter/codeigniter-plain.svg" width="65" height="65" alt="CodeIgniter" />
+  <br>CodeIgniter
   </td>
   </tr>
 

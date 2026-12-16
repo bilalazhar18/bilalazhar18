@@ -95,7 +95,7 @@ Senior Software Engineer | 8+ Years in Backend Engineering | Python â€¢ Django â
       <br>Vue.js
     </td>
     <td align="center" width="96">
-      <img src="https://techstack-generator.vercel.app/react-icon.svg" width="65" height="65" alt="React" />
+     <img src="https://skillicons.dev/icons?i=react" width="65" height="65" alt="React" />
       <br>React
     </td>
     <td align="center" width="96">

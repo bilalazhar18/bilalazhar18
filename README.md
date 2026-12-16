@@ -56,6 +56,10 @@ Senior Software Engineer | 8+ Years in Backend Engineering | Python â€¢ Django â
       <img src="https://skillicons.dev/icons?i=laravel" width="65" height="65" alt="Laravel" />
       <br>Laravel
     </td>
+   <td align="center" width="96">
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/codeigniter/codeigniter-original.svg" width="65"         height="65" alt="CodeIgniter" />
+      <br>CodeIgniter
+  </td>
   </tr>
 
   <tr>
@@ -106,6 +110,10 @@ Senior Software Engineer | 8+ Years in Backend Engineering | Python â€¢ Django â
       <img src="https://user-images.githubusercontent.com/25181517/192108372-f71d70ac-7ae6-4c0d-8395-51d8870c2ef0.png" width="65" height="65" alt="Git" />
       <br>Git
     </td>
+    <td align="center" width="96">
+    <img src="https://skillicons.dev/icons?i=cloudflare" width="65" height="65" alt="Cloudflare" />
+    <br>Cloudflare
+  </td>
   </tr>
 </table>
 
